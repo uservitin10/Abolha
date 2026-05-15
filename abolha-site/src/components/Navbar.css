@@ -1,0 +1,116 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 1.2rem 2rem;
+  transition: background 0.4s ease, box-shadow 0.4s ease, padding 0.4s ease;
+}
+
+.navbar--scrolled {
+  background: rgba(253, 246, 236, 0.95);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(45, 106, 79, 0.15);
+  padding: 0.8rem 2rem;
+}
+
+.navbar__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.navbar__brand-symbol {
+  font-size: 1.8rem;
+  color: var(--verde-claro);
+  line-height: 1;
+  display: block;
+  animation: float 4s ease-in-out infinite;
+}
+
+.navbar__brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar__brand-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--verde-profundo);
+  line-height: 1.1;
+}
+
+.navbar__brand-sub {
+  font-size: 0.65rem;
+  color: var(--verde-medio);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.navbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.navbar__link {
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: var(--texto-suave);
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius);
+  transition: color 0.2s, background 0.2s;
+  position: relative;
+  letter-spacing: 0.01em;
+}
+
+.navbar__link:hover { color: var(--verde-medio); background: rgba(82, 183, 136, 0.08); }
+.navbar__link--active { color: var(--verde-profundo); font-weight: 500; }
+.navbar__link--active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0.75rem;
+  right: 0.75rem;
+  height: 2px;
+  background: var(--verde-claro);
+  border-radius: 1px;
+}
+
+.navbar__toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--verde-profundo);
+  padding: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .navbar__toggle { display: flex; }
+  .navbar__nav {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: var(--creme);
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    z-index: 99;
+  }
+  .navbar__nav--open { display: flex; }
+  .navbar__link { font-size: 1.4rem; padding: 0.75rem 1.5rem; }
+}

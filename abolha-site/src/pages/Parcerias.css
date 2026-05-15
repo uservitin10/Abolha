@@ -1,0 +1,59 @@
+.parcerias__content { padding: 4rem 2rem 6rem; }
+.parcerias__inner { max-width: 1100px; margin: 0 auto; }
+
+.parcerias__intro {
+  font-size: 1.05rem;
+  color: var(--texto-suave);
+  max-width: 680px;
+  margin-bottom: 3rem;
+  line-height: 1.8;
+}
+
+.parcerias__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 4rem;
+}
+
+.parceria-card {
+  background: #fff;
+  border: 1px solid var(--borda);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.parceria-card:hover { transform: translateY(-3px); box-shadow: var(--sombra); }
+
+.parceria-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.parceria-card__tipo {
+  display: block;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--terra);
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.parceria-card h3 { font-size: 1rem; color: var(--verde-profundo); }
+
+.parceria-card p { font-size: 0.88rem; color: var(--texto-suave); line-height: 1.65; }
+
+.parceria-card__icon { color: var(--borda); flex-shrink: 0; margin-top: 2px; }
+
+.parcerias__intercambio {
+  background: var(--areia);
+  border-radius: var(--radius-lg);
+  padding: 3rem;
+}
+
+.parcerias__intercambio h2 { font-size: 1.6rem; margin-bottom: 1rem; color: var(--verde-profundo); }
+.parcerias__intercambio p { color: var(--texto-suave); line-height: 1.8; max-width: 640px; }
