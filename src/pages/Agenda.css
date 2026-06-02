@@ -1,0 +1,200 @@
+.agenda__content { padding: 4rem 2rem 6rem; }
+.agenda__inner { max-width: 960px; margin: 0 auto; }
+
+/* ============================
+   TAGUA ROCK CARD
+   ============================ */
+.tagua-rock-card {
+  position: relative;
+  background: #0a3fa8;
+  border-radius: 16px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 0;
+  margin-bottom: 3.5rem;
+  box-shadow: 0 12px 48px rgba(10, 63, 168, 0.4);
+  border: 2px solid rgba(255,223,0,0.3);
+}
+
+.tagua-rock-card__bg-stripes {
+  position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 28px,
+    rgba(0, 156, 59, 0.08) 28px,
+    rgba(0, 156, 59, 0.08) 30px
+  );
+}
+
+.tagua-rock-card__left {
+  padding: 2.5rem 2rem 2.5rem 2.5rem;
+  position: relative; z-index: 1;
+  display: flex; flex-direction: column; gap: 1rem;
+}
+
+.tagua-rock-card__badge {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: rgba(255,223,0,0.15);
+  border: 1px solid rgba(255,223,0,0.4);
+  color: #FFDF00;
+  font-size: 0.72rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  padding: 0.3rem 0.75rem; border-radius: 20px;
+  width: fit-content;
+}
+
+.tagua-rock-card__logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  color: #FFDF00;
+  line-height: 1;
+  text-shadow: 3px 3px 0px rgba(0,0,0,0.4);
+  letter-spacing: -0.02em;
+}
+
+.tagua-rock-card__logo span {
+  color: #fff;
+  display: block;
+  font-size: 1.3em;
+  text-shadow: 4px 4px 0px rgba(0,0,0,0.5);
+}
+
+.tagua-rock-card__edition {
+  font-size: 0.75rem; color: rgba(255,255,255,0.6);
+  text-transform: uppercase; letter-spacing: 0.12em; font-weight: 500;
+}
+
+.tagua-rock-card__save {
+  display: flex; flex-direction: column; gap: 0.2rem;
+}
+
+.tagua-rock-card__save-label {
+  font-size: 0.72rem; font-weight: 700;
+  color: #FFDF00; letter-spacing: 0.18em; text-transform: uppercase;
+}
+
+.tagua-rock-card__save-date {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-weight: 700; color: #fff;
+  background: rgba(255,223,0,0.15);
+  border: 2px solid #FFDF00;
+  border-radius: 8px;
+  padding: 0.2rem 1rem;
+  display: inline-block; line-height: 1.2;
+  text-shadow: 2px 2px 0 rgba(0,0,0,0.3);
+  width: fit-content;
+}
+
+.tagua-rock-card__desc {
+  font-size: 0.9rem; color: rgba(255,255,255,0.8);
+  line-height: 1.6; max-width: 420px;
+}
+
+.tagua-rock-card__meta {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem;
+}
+
+.tagua-rock-card__meta span {
+  display: flex; align-items: center; gap: 0.35rem;
+  font-size: 0.8rem; color: rgba(255,255,255,0.65);
+}
+
+.tagua-rock-card__btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: #FFDF00; color: #0a3fa8;
+  font-weight: 700; font-size: 0.85rem;
+  padding: 0.7rem 1.4rem; border-radius: 6px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: fit-content; letter-spacing: 0.02em;
+  text-transform: uppercase; font-family: var(--font-body);
+}
+
+.tagua-rock-card__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255,223,0,0.4);
+}
+
+/* Right side - Neymar illustration */
+.tagua-rock-card__right {
+  background: rgba(0,0,0,0.25);
+  display: flex; align-items: center; justify-content: center;
+  padding: 1.5rem; position: relative; overflow: hidden;
+}
+
+.tagua-rock-card__right::before {
+  content: '🇧🇷';
+  position: absolute; font-size: 8rem; opacity: 0.05;
+  bottom: -20px; right: -20px;
+}
+
+.tagua-rock-card__neymar-wrap {
+  display: flex; flex-direction: column; align-items: center; gap: 1rem;
+  position: relative; z-index: 1;
+}
+
+.tagua-rock-card__neymar-speech {
+  background: white;
+  color: #0a3fa8;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.6rem 1rem;
+  border-radius: 12px 12px 12px 0;
+  text-align: center;
+  line-height: 1.4;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.tagua-rock-card__neymar-svg {
+  width: 140px; height: auto;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.3));
+  animation: float 3s ease-in-out infinite;
+}
+
+.tagua-rock-card__neymar-caption {
+  font-size: 0.68rem;
+  color: rgba(255,255,255,0.55);
+  text-align: center;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+/* Section title */
+.agenda__section-title {
+  font-size: 1.4rem; color: var(--verde-profundo);
+  margin-bottom: 1.5rem;
+}
+
+/* Event cards */
+.agenda__events { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+
+.event-card {
+  background: #fff; border-radius: var(--radius-lg); padding: 2rem;
+  border: 1px solid var(--borda); border-left: 4px solid;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.event-card:hover { transform: translateX(4px); box-shadow: var(--sombra); }
+.event-card--verde { border-left-color: var(--verde-claro); }
+.event-card--terra { border-left-color: var(--terra); }
+
+.event-card__type {
+  font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em;
+  font-weight: 500; color: var(--verde-claro); margin-bottom: 0.5rem;
+}
+.event-card--terra .event-card__type { color: var(--terra); }
+.event-card__title { font-size: 1.2rem; color: var(--verde-profundo); margin-bottom: 0.75rem; }
+.event-card__desc { font-size: 0.9rem; color: var(--texto-suave); margin-bottom: 1.25rem; line-height: 1.65; }
+.event-card__meta { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; font-size: 0.8rem; color: var(--texto-suave); }
+.event-card__meta span { display: flex; align-items: center; gap: 0.35rem; }
+
+.agenda__note { padding: 1.5rem 2rem; background: var(--areia); border-radius: var(--radius-lg); font-size: 0.9rem; color: var(--texto-suave); }
+.agenda__note a { color: var(--verde-medio); font-weight: 500; }
+
+@media (max-width: 700px) {
+  .tagua-rock-card { grid-template-columns: 1fr; }
+  .tagua-rock-card__right { display: none; }
+}
