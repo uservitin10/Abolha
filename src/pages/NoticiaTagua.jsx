@@ -13,7 +13,7 @@ export default function NoticiaTagua() {
           <ChevronRight size={12} />
           <Link to="/noticias">Cultura</Link>
           <ChevronRight size={12} />
-          <span>Tagua Rock 2026</span>
+          <span>Tagua Rock — Line-up em breve</span>
         </div>
       </div>
 
@@ -22,19 +22,18 @@ export default function NoticiaTagua() {
 
           {/* Category tag */}
           <div className="g1-article__category">
-            <span className="g1-cat-tag">🎸 Música &amp; Cultura</span>
+            <span className="g1-cat-tag">🎸 Música & Cultura</span>
             <span className="g1-cat-tag g1-cat-tag--rock">Rock Autoral · DF</span>
           </div>
 
           {/* Headline */}
           <h1 className="g1-article__headline">
-            Tagua Rock 2026: segunda edição do festival celebra a cena autoral de Taguatinga no dia 27 de junho
+            O rock já está em concentração: Tagua Rock anuncia que em breve revela as 9 bandas do line-up oficial
           </h1>
 
-          {/* Subheadline / summary */}
+          {/* Subheadline */}
           <p className="g1-article__summary">
-            Com a missão de fortalecer o rock produzido no Distrito Federal, o festival reafirma que
-            a torcida pode mudar de camisa — mas quem vive o rock sabe onde é o seu lugar.
+            Os amplificadores estão ligados, as guitarras já começaram a aquecer — e a torcida do rock sabe: vem peso por aí. 🔥🤘
           </p>
 
           {/* Meta bar */}
@@ -49,78 +48,68 @@ export default function NoticiaTagua() {
               </div>
             </div>
             <div className="g1-article__meta-right">
-              <span className="g1-article__date"><Calendar size={13} /> 02 jun. 2026</span>
-              <span className="g1-article__read-time"><Clock size={13} /> 3 min de leitura</span>
+              <span className="g1-article__date"><Calendar size={13} /> 06 jun. 2026</span>
+              <span className="g1-article__read-time"><Clock size={13} /> 2 min de leitura</span>
             </div>
           </div>
 
           <div className="g1-article__divider" />
 
-          {/* Featured poster */}
+          {/* Featured image */}
           <div className="g1-article__poster-wrap">
             <img
-              src="/tagua-rock-poster.jpeg"
+              src="/tagua-rock-teaser.jpeg"
               className="g1-article__poster"
-              alt="Tagua Rock 2026 — Cartaz oficial com todas as atrações"
+              alt="Tagua Rock — Logo mais anunciaremos as bandas do line-up"
             />
             <p className="g1-article__poster-caption">
-              Cartaz oficial do Tagua Rock 2026 — 27 jun · 14h · Taguaparque · Entrada gratuita
+              Teaser oficial do Tagua Rock — "Logo mais anunciaremos as bandas do line-up"
             </p>
           </div>
 
           {/* Article body */}
           <div className="g1-article__body">
             <p>
-              A torcida pode até mudar de camisa, mas quem vive o rock sabe onde é o seu lugar.
-              No dia <strong>27 de junho</strong>, Taguatinga volta a ser palco de uma grande celebração
-              da música autoral, da cultura independente e da força das bandas da nossa cidade.
+              O <strong>Tagua Rock</strong> já está em concentração. Os amplificadores estão ligados,
+              as guitarras já começaram a aquecer — e a torcida do rock sabe: vem peso por aí.
             </p>
 
             <p>
-              O <strong>Tagua Rock 2026</strong> chega para sua segunda edição com a missão de
-              fortalecer a cena local, valorizar artistas do Distrito Federal e mostrar que o rock
-              produzido aqui tem identidade, qualidade e muito a dizer.
+              Em breve, serão anunciadas as <strong>9 bandas</strong> que irão subir ao palco da
+              terceira edição do festival. A expectativa está no ar, e quem acompanha a cena
+              autoral do Distrito Federal já sabe que o Tagua Rock não decepciona.
             </p>
 
             <blockquote className="g1-article__blockquote">
               <p>
-                "Quem esteve presente no ano passado sabe: não é apenas um festival. É um encontro
-                da cena, dos artistas, dos fãs e de todos que acreditam na cultura feita por quem
-                vive e constrói Taguatinga todos os dias."
+                "Aqui não tem VAR… Aqui o que vale é roda, distorção e rock'n'roll." 🤘🔥
               </p>
             </blockquote>
 
             <p>
-              A segunda edição reforça o compromisso da entidade com a cultura independente do
-              Distrito Federal. O evento é mais do que música — é resistência, identidade territorial
-              e valorização de quem faz acontecer no cotidiano de Taguatinga.
+              O festival, realizado pela <strong>A Bolha Cultura e Meio Ambiente</strong>, se consolidou
+              como um dos principais palcos da música autoral de Taguatinga, reunindo bandas locais,
+              fãs e toda a energia do rock produzido no DF.
             </p>
 
             <div className="g1-article__infobox">
-              <p className="g1-article__infobox-title">📅 Informações do evento</p>
+              <p className="g1-article__infobox-title">📢 Fique de olho</p>
               <ul>
-                <li><strong>Data:</strong> 27 de junho de 2026</li>
-                <li><strong>Horário:</strong> 14h</li>
-                <li><strong>Local:</strong> Taguaparque – Taguatinga, Brasília/DF</li>
-                <li><strong>Entrada:</strong> Gratuita</li>
-                <li><strong>Atrações:</strong> P-40, Podrera, Sonda Mãe, Entrequadras, 5 Generais, Bruno Z, Lumen Syndicate, Os Bucho Quebrado, Elffus</li>
-                <li><strong>Extra:</strong> Feira de artesanato e food trucks</li>
+                <li><strong>Em breve:</strong> As 9 bandas do line-up oficial</li>
+                <li><strong>Festival:</strong> Tagua Rock — 3ª Edição</li>
+                <li><strong>Realização:</strong> A Bolha Cultura e Meio Ambiente</li>
+                <li><strong>Local:</strong> Taguatinga – Brasília/DF</li>
               </ul>
             </div>
 
             <p>
-              🔥 Atrações, programação e mais novidades serão divulgadas em breve pelos
-              canais oficiais da A Bolha Cultura e Meio Ambiente.
-            </p>
-
-            <p>
-              <strong>TAGUA ROCK 2026 — A nossa seleção entra em campo. 🤘</strong>
+              Acompanhe os canais oficiais da A Bolha para não perder o anúncio do line-up. 🎸
             </p>
           </div>
 
           {/* Tags */}
           <div className="g1-article__tags">
-            {['#TaguaRock2026', '#RockAutoral', '#Taguatinga', '#RockDF', '#CulturaDF'].map(tag => (
+            {['#TaguaRock', '#RockDF', '#RockAutoral', '#FestivalDeRock', '#Taguatinga'].map(tag => (
               <span key={tag} className="g1-article__tag">{tag}</span>
             ))}
           </div>
@@ -142,16 +131,16 @@ export default function NoticiaTagua() {
           <div className="g1-sidebar-card">
             <p className="g1-sidebar-card__title">Mais eventos</p>
             <Link to="/agenda" className="g1-sidebar-item">
+              <span className="g1-sidebar-item__cat verde">Festival</span>
+              <span className="g1-sidebar-item__text">Tagua Rock — 27 Jun · Taguaparque</span>
+            </Link>
+            <Link to="/agenda" className="g1-sidebar-item">
               <span className="g1-sidebar-item__cat verde">Oficina</span>
               <span className="g1-sidebar-item__text">Aquarela do Cerrado — 14 Jun</span>
             </Link>
             <Link to="/agenda" className="g1-sidebar-item">
               <span className="g1-sidebar-item__cat terra">Exposição</span>
               <span className="g1-sidebar-item__text">Raízes e Galhos — 21 Jun</span>
-            </Link>
-            <Link to="/agenda" className="g1-sidebar-item">
-              <span className="g1-sidebar-item__cat verde">Campanha</span>
-              <span className="g1-sidebar-item__text">Mutirão de Plantio — 5 Jul</span>
             </Link>
             <Link to="/agenda" className="g1-sidebar-card__link">Ver agenda completa →</Link>
           </div>
