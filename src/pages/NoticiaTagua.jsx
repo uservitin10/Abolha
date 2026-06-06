@@ -56,20 +56,15 @@ export default function NoticiaTagua() {
 
           <div className="g1-article__divider" />
 
-          {/* Featured banner */}
-          <div className="g1-article__featured-banner">
-            <div className="g1-article__banner-content">
-              <div className="g1-article__banner-text">
-                <p className="g1-article__banner-label">SAVE THE DATE</p>
-                <p className="g1-article__banner-date">27.06.2026</p>
-                <p className="g1-article__banner-sub">Taguatinga · Brasília/DF</p>
-              </div>
-              <div className="g1-article__banner-title">
-                TAGUA<br /><strong>ROCK</strong>
-              </div>
-            </div>
-            <p className="g1-article__banner-caption">
-              Atrações e programação completa serão divulgadas em breve. 🤘
+          {/* Featured poster */}
+          <div className="g1-article__poster-wrap">
+            <img
+              src="/tagua-rock-poster.jpeg"
+              className="g1-article__poster"
+              alt="Tagua Rock 2026 — Cartaz oficial com todas as atrações"
+            />
+            <p className="g1-article__poster-caption">
+              Cartaz oficial do Tagua Rock 2026 — 27 jun · 14h · Taguaparque · Entrada gratuita
             </p>
           </div>
 
@@ -105,9 +100,11 @@ export default function NoticiaTagua() {
               <p className="g1-article__infobox-title">📅 Informações do evento</p>
               <ul>
                 <li><strong>Data:</strong> 27 de junho de 2026</li>
-                <li><strong>Local:</strong> Taguatinga – Brasília/DF</li>
-                <li><strong>Edição:</strong> 2ª edição do Tagua Rock</li>
-                <li><strong>Atrações:</strong> A serem divulgadas em breve</li>
+                <li><strong>Horário:</strong> 14h</li>
+                <li><strong>Local:</strong> Taguaparque – Taguatinga, Brasília/DF</li>
+                <li><strong>Entrada:</strong> Gratuita</li>
+                <li><strong>Atrações:</strong> P-40, Podrera, Sonda Mãe, Entrequadras, 5 Generais, Bruno Z, Lumen Syndicate, Os Bucho Quebrado, Elffus</li>
+                <li><strong>Extra:</strong> Feira de artesanato e food trucks</li>
               </ul>
             </div>
 

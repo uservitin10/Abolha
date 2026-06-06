@@ -90,52 +90,12 @@ export default function Agenda() {
               </Link>
             </div>
 
-            <div className="tagua-rock-card__right" aria-hidden="true">
-              <div className="tagua-rock-card__neymar-wrap">
-                <div className="tagua-rock-card__neymar-speech">
-                  Ei Ney, a gente te ama,<br />mas hoje tem rock! 🎸
-                </div>
-                {/* Neymar SVG illustration */}
-                <svg className="tagua-rock-card__neymar-svg" viewBox="0 0 180 220" xmlns="http://www.w3.org/2000/svg">
-                  {/* Body falling / diving pose */}
-                  <ellipse cx="90" cy="200" rx="55" ry="8" fill="rgba(0,0,0,0.15)" />
-                  {/* Shirt - yellow Brazil */}
-                  <ellipse cx="90" cy="130" rx="32" ry="38" fill="#FFDF00" />
-                  {/* Shorts - blue */}
-                  <rect x="72" y="155" width="36" height="28" rx="4" fill="#009C3B" />
-                  {/* Left leg */}
-                  <rect x="74" y="178" width="14" height="26" rx="5" fill="#f4c89a" transform="rotate(-15 74 178)" />
-                  {/* Right leg up in the air */}
-                  <rect x="96" y="145" width="14" height="30" rx="5" fill="#f4c89a" transform="rotate(-60 96 145)" />
-                  {/* Socks white */}
-                  <rect x="68" y="193" width="14" height="12" rx="3" fill="white" transform="rotate(-15 68 193)" />
-                  {/* Boot left */}
-                  <ellipse cx="68" cy="207" rx="10" ry="6" fill="#111" transform="rotate(-15 68 207)" />
-                  {/* Arms flailing */}
-                  <line x1="80" y1="130" x2="48" y2="108" stroke="#f4c89a" strokeWidth="10" strokeLinecap="round" />
-                  <line x1="100" y1="130" x2="130" y2="105" stroke="#f4c89a" strokeWidth="10" strokeLinecap="round" />
-                  {/* Head */}
-                  <circle cx="90" cy="95" r="22" fill="#f4c89a" />
-                  {/* Hair */}
-                  <ellipse cx="90" cy="76" rx="20" ry="10" fill="#2a1a0a" />
-                  <ellipse cx="75" cy="80" rx="8" ry="12" fill="#2a1a0a" />
-                  <ellipse cx="105" cy="80" rx="8" ry="12" fill="#2a1a0a" />
-                  {/* Eyes X X (knocked out) */}
-                  <text x="78" y="96" fontSize="11" fill="#333" fontWeight="bold">✕</text>
-                  <text x="93" y="96" fontSize="11" fill="#333" fontWeight="bold">✕</text>
-                  {/* Mouth - ouch */}
-                  <path d="M82 104 Q90 100 98 104" stroke="#c0392b" strokeWidth="2" fill="none" strokeLinecap="round" />
-                  {/* Stars around head */}
-                  <text x="55" y="75" fontSize="14">⭐</text>
-                  <text x="115" y="72" fontSize="14">⭐</text>
-                  <text x="85" y="60" fontSize="12">✨</text>
-                  {/* Brazil number 10 on shirt */}
-                  <text x="82" y="140" fontSize="16" fill="#009C3B" fontWeight="bold" fontFamily="serif">10</text>
-                </svg>
-                <div className="tagua-rock-card__neymar-caption">
-                  A torcida pode até mudar de camisa,<br />mas quem vive o rock sabe onde é o seu lugar 🎵
-                </div>
-              </div>
+            <div className="tagua-rock-card__right">
+              <img
+                src="/tagua-rock.jpeg"
+                className="tagua-rock-card__img"
+                alt="Tagua Rock 2026 - Save the Date"
+              />
             </div>
           </div>
           {/* ===== FIM TAGUA ROCK ===== */}
